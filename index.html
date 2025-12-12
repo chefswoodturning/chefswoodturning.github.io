@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHEF'S WOODTURNING LLC | Custom Wood Product Manufacturing</title>
+    <meta name="description" content="Professional woodturning and custom wood product manufacturing in Riverview, FL. Bespoke designs, architectural millwork, and artisanal craftsmanship.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --primary-color: #2C2C2C;
+            --accent-color: #8B5E3C;
+            --accent-hover: #6F4B30;
+            --bg-light: #F9F7F2;
+            --bg-white: #FFFFFF;
+            --text-dark: #1A1A1A;
+            --text-gray: #555555;
+            --border-color: #E0E0E0;
+            --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--bg-light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background-color: var(--accent-color);
+            color: white;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+            border: 2px solid var(--accent-color);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--accent-color);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-header span {
+            display: block;
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .section-header p {
+            color: var(--text-gray);
+        }
+
+        /* Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1610505466170-6b60e6cd1640?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            color: white;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-btn {
+            padding: 18px 40px;
+            background-color: white;
+            color: var(--primary-color);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: none;
+        }
+
+        .hero-btn:hover {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        /* About Section */
+        .about-section {
+            background-color: var(--bg-white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            border-radius: 4px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .about-content h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            color: var(--text-gray);
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        .stats-row {
+            display: flex;
+            gap: 40px;
+            margin-top: 30px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 30px;
+        }
+
+        .stat-item h4 {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 5px;
+        }
+
+        .stat-item span {
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        /* Services Section */
+        .services-section {
+            background-color: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: var(--bg-white);
+            padding: 40px 30px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-soft);
+            border-color: var(--accent-color);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 25px;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+
+        /* Advantages Section */
+        .advantages-section {
+            background-color: var(--bg-white);
+        }
+
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .advantage-item {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .advantage-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: rgba(139, 94, 60, 0.15);
+            line-height: 1;
+            margin-bottom: -20px;
+            margin-left: -10px;
+        }
+
+        .advantage-content {
+            z-index: 1;
+        }
+
+        .advantage-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .advantage-content p {
+            color: var(--text-gray);
+        }
+
+        /* Process Section */
+        .process-section {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+        }
+
+        .process-section .section-header h2,
+        .process-section .section-header p {
+            color: white;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+            position: relative;
+        }
+
+        .process-grid::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background-color: rgba(255,255,255,0.2);
+            z-index: 0;
+        }
+
+        .process-step {
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-icon {
+            width: 80px;
+            height: 80px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            font-size: 1.5rem;
+            color: white;
+            box-shadow: 0 0 0 10px rgba(139, 94, 60, 0.3);
+        }
+
+        .process-step h3 {
+            color: white;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .process-step p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+        }
+
+        /* Contact & CTA Section */
+        .cta-section {
+            background: linear-gradient(to right, #f4f4f4 50%, #fff 50%);
+            padding: 0;
+        }
+
+        .cta-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .cta-image {
+            background: url('https://images.unsplash.com/photo-1622329388339-1833534d0c9f?q=80&w=2070&auto=format&fit=crop') no-repeat center center;
+            background-size: cover;
+            min-height: 500px;
+        }
+
+        .cta-content {
+            padding: 100px 80px;
+            background-color: var(--bg-white);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .cta-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-content p {
+            color: var(--text-gray);
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: white;
+            padding: 80px 0 30px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            display: block;
+        }
+
+        .footer-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 40px;
+            color: rgba(255,255,255,0.6);
+        }
+
+        .footer-info i {
+            color: var(--accent-color);
+            margin-right: 10px;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.4);
+        }
+
+        /* Modals */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .modal.show {
+            opacity: 1;
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 50px;
+            width: 90%;
+            max-width: 600px;
+            position: relative;
+            transform: translateY(-50px);
+            transition: transform 0.4s ease;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .modal.show .modal-content {
+            transform: translateY(0);
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #aaa;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .close-modal:hover {
+            color: var(--primary-color);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--primary-color);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid var(--border-color);
+            background-color: #FAFAFA;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            background-color: white;
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .success-icon {
+            font-size: 4rem;
+            color: #27ae60;
+            text-align: center;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 { font-size: 3.5rem; }
+            .about-grid, .cta-grid { grid-template-columns: 1fr; }
+            .about-image { margin-bottom: 40px; }
+            .cta-image { display: none; }
+            .services-grid, .advantages-grid, .process-grid { grid-template-columns: 1fr; gap: 40px; }
+            .process-grid::before { display: none; }
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1rem; }
+            .section-header h2 { font-size: 2rem; }
+            .modal-content { padding: 30px 20px; margin: 20% auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">CHEF'S <span>WOODTURNING</span></a>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#advantages">Why Us</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#" class="btn-contact-trigger">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Main Screen -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Refining Nature’s Canvas Into Timeless Art</h1>
+            <p>Chef's Woodturning LLC specializes in bespoke wood product manufacturing, delivering artisanal precision and structural elegance for residential and commercial spaces.</p>
+            <button class="hero-btn btn-contact-trigger">Start Your Project</button>
+        </div>
+    </section>
+
+    <!-- 2. About Us -->
+    <section id="about" class="section-padding about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1502163140606-888448ae8cfe?q=80&w=2070&auto=format&fit=crop" alt="Woodworking artisan">
+                </div>
+                <div class="about-content">
+                    <div class="section-header" style="text-align: left; margin-bottom: 30px; margin-left: 0;">
+                        <span>Who We Are</span>
+                        <h2>Masters of the Lathe</h2>
+                    </div>
+                    <p>At Chef's Woodturning LLC, we are more than just manufacturers; we are custodians of a timeless craft. Based in Riverview, Florida, our facility blends traditional woodturning techniques with modern precision machinery to create exceptional wood products.</p>
+                    <p>We work with architects, designers, and homeowners to transform raw timber into structural art. Whether it is a single prototype or a large-scale production run, our dedication to quality remains unwavering. Every piece that leaves our shop is inspected for grain consistency, finish quality, and dimensional accuracy. We believe that true luxury lies in the details of the grain.</p>
+                    
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <h4>100%</h4>
+                            <span>Custom Made</span>
+                        </div>
+                        <div class="stat-item">
+                            <h4>Premium</h4>
+                            <span>Material Selection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services -->
+    <section id="services" class="section-padding services-section">
+        <div class="container">
+            <div class="section-header">
+                <span>Our Expertise</span>
+                <h2>Crafted Solutions</h2>
+                <p>We provide comprehensive wood manufacturing services tailored to your specific architectural and design requirements.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shapes"></i>
+                    </div>
+                    <h3>Custom Woodturning</h3>
+                    <p>We specialize in creating complex spindles, columns, and balusters. From intricate period reproductions to sleek modern cylinders, our lathes handle varying diameters with exacting precision.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3>Architectural Millwork</h3>
+                    <p>Our team fabricates custom moldings, corbels, and decorative accents that define a room. We ensure that every architectural element integrates seamlessly with your existing design language.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Bespoke Furniture Components</h3>
+                    <p>We manufacture high-end legs, bases, and structural components for furniture designers. By using premium hardwoods, we guarantee stability and aesthetic superiority for your final pieces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Advantages (Why Choose Us) -->
+    <section id="advantages" class="section-padding advantages-section">
+        <div class="container">
+            <div class="section-header">
+                <span>The Chef's Standard</span>
+                <h2>Why Partner With Us</h2>
+            </div>
+
+            <div class="advantages-grid">
+                <!-- Advantage 1 -->
+                <div class="advantage-item">
+                    <div class="advantage-number">01</div>
+                    <div class="advantage-content">
+                        <h3>Material Integrity</h3>
+                        <p>We source only the finest kiln-dried hardwoods to ensure stability and longevity. Our deep understanding of wood grain behavior prevents warping and ensures a flawless finish.</p>
+                    </div>
+                </div>
+
+                <!-- Advantage 2 -->
+                <div class="advantage-item">
+                    <div class="advantage-number">02</div>
+                    <div class="advantage-content">
+                        <h3>Scalable Production</h3>
+                        <p>Whether you require a single custom newel post or five hundred uniform table legs, our workflow is optimized for efficiency without compromising the handcrafted feel.</p>
+                    </div>
+                </div>
+
+                <!-- Advantage 3 -->
+                <div class="advantage-item">
+                    <div class="advantage-number">03</div>
+                    <div class="advantage-content">
+                        <h3>Collaborative Design</h3>
+                        <p>We don't just cut wood; we consult. We work closely with clients to refine CAD drawings and prototypes, ensuring the physical product matches the creative vision perfectly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Process -->
+    <section id="process" class="section-padding process-section">
+        <div class="container">
+            <div class="section-header">
+                <span>Workflow</span>
+                <h2>From Sketch to Structure</h2>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>1. Consultation & Design</h3>
+                    <p>We begin by analyzing your blueprints or sketches. We discuss wood species, dimensions, and structural requirements to finalize the production plan.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>2. Precision Turning</h3>
+                    <p>Using our advanced lathes and tooling, our artisans shape the raw timber. This stage combines automated precision with the careful eye of a master craftsman.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon">
+                        <i class="fas fa-check-double"></i>
+                    </div>
+                    <h3>3. Finishing & Delivery</h3>
+                    <p>Every piece undergoes rigorous sanding and quality inspection. We package the products securely to ensure they arrive at your site ready for installation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Call to Action / Contact Phrases -->
+    <section class="cta-section">
+        <div class="container-fluid" style="padding: 0;">
+            <div class="cta-grid">
+                <div class="cta-content">
+                    <h2>Let's Shape Your Vision</h2>
+                    <p>Ready to elevate your next project with premium wood components? We are currently accepting new commissions for both residential and commercial applications.</p>
+                    
+                    <div style="margin-bottom: 30px;">
+                        <h4 style="font-size: 1.1rem; margin-bottom: 10px;">Connect with us to discuss:</h4>
+                        <ul style="color: var(--text-gray); padding-left: 20px;">
+                            <li style="margin-bottom: 5px;">• Custom fabrication quotes</li>
+                            <li style="margin-bottom: 5px;">• Material availability inquiries</li>
+                            <li style="margin-bottom: 5px;">• Large-scale manufacturing partnerships</li>
+                        </ul>
+                    </div>
+
+                    <button class="btn btn-contact-trigger">Request a Quote</button>
+                </div>
+                <div class="cta-image"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer (Contacts) -->
+    <footer>
+        <div class="container">
+            <a href="#" class="footer-logo">CHEF'S WOODTURNING LLC</a>
+            
+            <div class="footer-info">
+                <p><i class="fas fa-map-marker-alt"></i> 13703 Artesa Bell Dr, Riverview, FL 33579</p>
+                <p><i class="fas fa-envelope"></i> main@chefswoodturning.pro</p>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2024 CHEF'S WOODTURNING LLC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="section-header" style="margin-bottom: 30px;">
+                <h2>Contact Us</h2>
+                <p>Fill out the form below and our team will get back to you shortly.</p>
+            </div>
+            
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" id="name" class="form-control" required placeholder="John Doe">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" id="email" class="form-control" required placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject" class="form-label">Subject</label>
+                    <select id="subject" class="form-control">
+                        <option value="quote">Request a Quote</option>
+                        <option value="partnership">Partnership Inquiry</option>
+                        <option value="general">General Information</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" class="form-control" required placeholder="Tell us about your project details..."></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content" style="text-align: center; padding: 60px 40px;">
+            <span class="close-modal">&times;</span>
+            <i class="fas fa-check-circle success-icon"></i>
+            <h2>Message Sent!</h2>
+            <p style="color: var(--text-gray); margin-top: 15px;">Thank you for contacting Chef's Woodturning LLC. We have received your inquiry and will respond to your email address shortly.</p>
+            <button class="btn" style="margin-top: 30px;" onclick="document.getElementById('successModal').style.display='none'">Close</button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Modal Logic
+            const contactModal = document.getElementById('contactModal');
+            const successModal = document.getElementById('successModal');
+            const contactButtons = document.querySelectorAll('.btn-contact-trigger');
+            const closeButtons = document.querySelectorAll('.close-modal');
+            const contactForm = document.getElementById('contactForm');
+
+            // Open Contact Modal
+            contactButtons.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    contactModal.style.display = 'block';
+                    setTimeout(() => {
+                        contactModal.classList.add('show');
+                    }, 10);
+                });
+            });
+
+            // Close Modals
+            function closeModal(modal) {
+                modal.classList.remove('show');
+                setTimeout(() => {
+                    modal.style.display = 'none';
+                }, 300);
+            }
+
+            closeButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    closeModal(contactModal);
+                    closeModal(successModal);
+                });
+            });
+
+            // Click outside to close
+            window.addEventListener('click', (e) => {
+                if (e.target == contactModal) {
+                    closeModal(contactModal);
+                }
+                if (e.target == successModal) {
+                    closeModal(successModal);
+                }
+            });
+
+            // Form Submission
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                // Simulate loading/sending
+                const submitBtn = contactForm.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerText;
+                submitBtn.innerText = 'Sending...';
+                submitBtn.disabled = true;
+
+                setTimeout(() => {
+                    // Reset form and UI
+                    contactForm.reset();
+                    submitBtn.innerText = originalText;
+                    submitBtn.disabled = false;
+                    
+                    // Switch modals
+                    closeModal(contactModal);
+                    successModal.style.display = 'block';
+                    setTimeout(() => {
+                        successModal.classList.add('show');
+                    }, 100); // Slight delay for smooth transition
+                }, 1500);
+            });
+
+            // Navbar Scroll Effect
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+                    header.style.padding = '0';
+                } else {
+                    header.style.boxShadow = 'none';
+                }
+            });
+
+            // Mobile Menu (Simple toggle)
+            const mobileBtn = document.getElementById('mobileMenuBtn');
+            const navLinks = document.querySelector('.nav-links');
+            
+            mobileBtn.addEventListener('click', () => {
+                const currentDisplay = window.getComputedStyle(navLinks).display;
+                if (currentDisplay === 'none') {
+                    navLinks.style.display = 'flex';
+                    navLinks.style.flexDirection = 'column';
+                    navLinks.style.position = 'absolute';
+                    navLinks.style.top = '80px';
+                    navLinks.style.left = '0';
+                    navLinks.style.width = '100%';
+                    navLinks.style.backgroundColor = 'white';
+                    navLinks.style.padding = '20px';
+                    navLinks.style.boxShadow = '0 5px 10px rgba(0,0,0,0.1)';
+                } else {
+                    navLinks.style.display = 'none'; // Note: In a real responsive framework, CSS media queries handle the reset
+                }
+            });
+        });
+    </script>
+</body>
+</html>
